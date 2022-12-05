@@ -51,5 +51,5 @@ public IEnumerator GetBalance()
 
 # Available Features
 
-- Basic StarEx Cryptographic Library
+- StarEx Cryptographic Library
 - Low-Level and High-Level [Reddio API](https://docs.reddio.com/guide/api-reference/api-reference.html) client.
