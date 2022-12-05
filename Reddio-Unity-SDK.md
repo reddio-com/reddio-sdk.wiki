@@ -1,0 +1,50 @@
+# Introduction
+
+Reddio Unity SDK provides unity CSharp scripts for using [Reddio API](https://docs.reddio.com/guide/api-reference/api-reference.html), in async/await pattern or Unity Coroutine pattern.
+
+# Getting Started
+
+### 1. Import Reddio Unity SDK and dependencies.
+
+- Reddio Unity SDK requires [UniTask](https://github.com/Cysharp/UniTask) for providing APIs in Unity Coroutine style, you can download UniTask from [here](https://github.com/Cysharp/UniTask/releases)
+- Download the latest version of Reddio Unity SDK [here](https://github.com/reddio-com/reddio-unity-sdk/releases).
+- Optional: If you want to interact with the wallet application (eg. MetaMask), you should install WalletConnect by following [these instructions](https://github.com/WalletConnect/WalletConnectUnity#installation) 
+
+After setup these packages for your Unity project, you can write scripts for your application with Reddio API.
+
+### 2. Example: Write a script to query the user's balances with `stark_key`
+
+With async/await:
+
+```csharp
+public async ResponseWrapper<GetBalanceResponse> GetBalance()
+{
+    var reddioRestClient = ReddioRestClient.Testnet();
+    return await reddioRestClient.GetBalance(
+        new GetBalanceMessage("0x1c2847406b96310a32c379536374ec034b732633e8675860f20f4141e701ff4", ""));
+}
+```
+
+Or with Unity Coroutine:
+
+```csharp
+public void OnClick()
+{
+    StartCoroutine(GetBalance());
+}
+
+public IEnumerator GetBalance()
+{
+    var reddioRestClient = ReddioRestClient.Testnet();
+    var unityClient = new ReddioUnityRestClient(reddioRestClient);
+
+    yield return unityClient.GetBalance(
+        new GetBalanceMessage("0x1c2847406b96310a32c379536374ec034b732633e8675860f20f4141e701ff4", ""),
+        (balance) =>
+        {
+            Debug.Log("balance: " + balance);
+            // your codes here
+        },
+        (error) => { // resolve the exception });
+}
+```
