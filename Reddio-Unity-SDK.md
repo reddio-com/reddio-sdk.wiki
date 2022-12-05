@@ -17,11 +17,12 @@ After setup these packages for your Unity project, you can write scripts for you
 With async/await:
 
 ```csharp
-public async ResponseWrapper<GetBalanceResponse> GetBalance()
+public async void GetBalance()
 {
     var reddioRestClient = ReddioRestClient.Testnet();
-    return await reddioRestClient.GetBalance(
+    var balance = await reddioRestClient.GetBalance(
         new GetBalanceMessage("0x1c2847406b96310a32c379536374ec034b732633e8675860f20f4141e701ff4", ""));
+    Debug.Log("balance: " + balance);
 }
 ```
 
