@@ -50,6 +50,26 @@ public IEnumerator GetBalance()
 }
 ```
 
+# Well-known Classes and Methods
+
+## Low-Level API: `IReddioRestClient` and `ReddioRestClient`
+`IReddioRestClient` is the interface of Low-Level API for using [Reddio API](https://docs.reddio.com/guide/api-reference/api-reference.html), you could find the corresponding methods for each rest API.
+
+`ReddioRestClient` is the implementation of Low-Level Rest API, and there are two factory methods for instantiating: `ReddioRestClient.mainnet()` and `ReddioRestClient.testnet()`.
+
+## High-Level API: `IReddioClient` and `ReddioClient`
+
+`IReddioClient` is the interface for High-Level API. It encapsulates the complex and boring codes for signing the request with StarEx Cryptographic Library for easy-to-use purposes.
+
+The default implementation is `ReddioClient`.
+
+We recommend using High-Level API for a better experience.
+
+
+## StarEx Cryptographic Library: `CryptoService`
+
+`CryptoService` provides interaction with StarEx Cryptographic, like Signing and Public-key cryptography related methods.
+
 # Available Features
 
 - StarEx Cryptographic Library
