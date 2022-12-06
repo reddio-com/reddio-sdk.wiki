@@ -40,6 +40,28 @@ public void getBalances() throws ExecutionException, InterruptedException {
 }
 ```
 
+# Well-known Classes and Methods
+
+## Low-Level API: `ReddioRestClient` and `DefaultReddioRestClient`
+`com.reddio.api.v1.rest.ReddioRestClient` is the `interface` of Low-Level API for using [Reddio API](https://docs.reddio.com/guide/api-reference/api-reference.html), you could find the corresponding methods for each rest API.
+
+`com.reddio.api.v1.rest.DefaultReddioRestClient` is the implementation of Low-Level Rest API, and there are two factory methods for instantiating: `DefaultReddioRestClient.mainnet()` and `DefaultReddioRestClient.testnet()`.
+
+## High-Level API: `ReddioClient` and `DefaultReddioClient`
+
+`com.reddio.api.v1.ReddioClient` is the `interface` for High-Level API. It encapsulates the complex and boring codes for signing the request with StarEx Cryptographic Library for easy-to-use purposes. 
+
+`com.reddio.api.v1.ReddioClient.WithStarkExSigner` is the `interface` for Ethereum interactions like deposit and withdrawal on Layer1. `WithStarkExSigner` could be spawned from `ReddioClient` with a private key.
+
+The default implementations are `com.reddio.api.v1.DefaultReddioClient` and `com.reddio.api.v1.DefaultReddioClient.DefaultWithStarkExSigner`
+
+We recommend using High-Level API for a better experience.
+
+## StarEx Cryptographic Library: `CryptoService`
+
+`com.reddio.crypto.CryptoService` provides interaction with StarEx Cryptographic, like Signing and Public-key cryptography related methods.
+
+
 # Available Features
 
 - StarEx Cryptographic Library
