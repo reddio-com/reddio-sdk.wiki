@@ -71,6 +71,13 @@ public class App
 
 ```
 
+Please notice that the default behavior of `watchDeposit` is:
+
+- watching events from the latest block
+- emit events with at least 16 block confirmation
+
+To change the behavior, you could use other overloads of `watchDeposit`, and change the parameters: `startBlockNumber` and `requiredBlockConfirmation`.
+
 ## Step 3: run the application and give it a try
 
 You could run the application, then deposit some assets on <https://demos.reddio.com>. As the transaction completes, you could see the output like this on the console:
