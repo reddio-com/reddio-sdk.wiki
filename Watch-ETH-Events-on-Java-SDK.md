@@ -110,3 +110,48 @@ You could run the application, then deposit some assets on <https://demos.reddio
 }
 ```
 
+# Reference
+
+## watchDeposit
+
+`watchDeposit` is the method for watching `LogDeposit` events. `watchDeposit` is a non-blocking method, it runs in background, and returns `Disposable` for cancellation.
+
+There are 3 overload for `watchDeposit`:
+
+- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer);`
+- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer, BigInteger startBlockNumber);`
+- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
+
+Parameter `consumer` should resolve the event, implement your own logic here.
+
+The first overload is the default behavior, it watches events from the 16 blocks ahead of the latest block, and emit events with at least 16 block confirmations. The rest two overloads are for customizing the behavior.
+
+`Deposits.LogDepositEventResponse` is the class for the event, it contains all the information of the event:
+
+- field `log` includes the raw log data, including metadata like transaction hash, block number, and so on.
+- field `depositorEthKey` is the ethereum address of the depositor.
+- field `starkKey` is the stark key of the depositor, the type is `BigInteger`, you could convert it to hex string with `starkKey.toString(16)`.
+- field `assetId`, `assetType` and `vaultId` identify the asset on L2, ref: <https://docs.starkware.co/starkex/spot/shared/starkex-specific-concepts.html#assetinfo_assettype_and_assetid_spot>
+- field `nonQuantizedAmount` and `quantizedAmount` are the amount of the asset.
+
+## watchNftDeposit
+
+`watchNftDeposit` is the method for watching `LogNftDeposit` events. `watchNftDeposit` is a non-blocking method, it runs in background, and returns `Disposable` for cancellation.
+
+There are 3 overload for `watchNftDeposit`:
+
+- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer);`
+- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer, BigInteger startBlockNumber);`
+- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
+
+Parameter `consumer` should resolve the event, implement your own logic here.
+
+The first overload is the default behavior, it watches events from the 16 blocks ahead of the latest block, and emit events with at least 16 block confirmations. The rest two overloads are for customizing the behavior.
+
+`Deposits.LogNftDepositEventResponse` is the class for the event, it contains all the information of the event:
+
+- field `log` includes the raw log data, including metadata like transaction hash, block number, and so on.
+- field `depositorEthKey` is the ethereum address of the depositor.
+- field `tokenId` is the token id of the NFT.
+- field `starkKey` is the stark key of the depositor, the type is `BigInteger`, you could convert it to hex string with `starkKey.toString(16)`.
+- field `assetId`, `assetType` and `vaultId` identify the asset on L2, ref: <https://docs.starkware.co/starkex/spot/shared/starkex-specific-concepts.html#assetinfo_assettype_and_assetid_spot>
