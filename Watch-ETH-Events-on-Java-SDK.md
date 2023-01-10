@@ -22,7 +22,7 @@ Then add the `reddio-api` dependency:
 <dependency>
     <groupId>com.reddio</groupId>
     <artifactId>reddio-api</artifactId>
-    <version>0.0.16</version>
+    <version>0.0.17</version>
 </dependency>
 ```
 
@@ -73,7 +73,7 @@ public class App
 
 Please notice that the default behavior of `watchDeposit` is:
 
-- watching events from the latest block
+- watching events start from the 16 blocks ahead of the latest block
 - emit events with at least 16 block confirmations
 
 To change the behavior, you could use other overloads of `watchDeposit`, and change the parameters: `startBlockNumber` and `requiredBlockConfirmation`.
