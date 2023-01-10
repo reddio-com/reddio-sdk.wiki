@@ -22,7 +22,7 @@ Then add the `reddio-api` dependency:
 <dependency>
     <groupId>com.reddio</groupId>
     <artifactId>reddio-api</artifactId>
-    <version>0.0.15</version>
+    <version>0.0.16</version>
 </dependency>
 ```
 
