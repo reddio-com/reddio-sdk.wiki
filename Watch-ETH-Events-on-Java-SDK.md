@@ -74,7 +74,7 @@ public class App
 Please notice that the default behavior of `watchDeposit` is:
 
 - watching events from the latest block
-- emit events with at least 16 block confirmation
+- emit events with at least 16 block confirmations
 
 To change the behavior, you could use other overloads of `watchDeposit`, and change the parameters: `startBlockNumber` and `requiredBlockConfirmation`.
 
