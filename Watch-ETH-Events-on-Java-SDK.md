@@ -31,7 +31,7 @@ Then add the `reddio-api` dependency:
 There are example codes for watching `Deposit` events:
 
 ```java
-public class App 
+public class App
 {
     public static void main( String[] args )
     {
@@ -49,8 +49,10 @@ public class App
         // notice the method watchDeposit would not block the thread, it runs in background, and returns Disposable for cancellation
         Disposable disposable = ethereumInteraction.watchDeposit((it) -> {
             try {
+                final Deposits.LogDepositEventResponse event = it.component1();
+                final EthBlock ethBlock = it.component2();
                 // once received the event, print it
-                String asJson = om.writeValueAsString(it);
+                String asJson = om.writeValueAsString(event);
                 System.out.println(asJson);
             } catch (JsonProcessingException e) {
                 throw new RuntimeException(e);
@@ -68,7 +70,6 @@ public class App
         disposable.dispose();
     }
 }
-
 ```
 
 Please notice that the default behavior of `watchDeposit` is:
