@@ -110,6 +110,7 @@ You could run the application, then deposit some assets on <https://demos.reddio
     "quantizedAmount":100
 }
 ```
+The definition of log field is (ethernum log definition)[https://github.com/ethereum/go-ethereum/blob/v1.10.26/core/types/log.go#L31]
 
 # Reference
 
