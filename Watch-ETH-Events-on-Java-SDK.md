@@ -22,7 +22,7 @@ Then add the `reddio-api` dependency:
 <dependency>
     <groupId>com.reddio</groupId>
     <artifactId>reddio-api</artifactId>
-    <version>0.0.17</version>
+    <version>0.0.18</version>
 </dependency>
 ```
 
@@ -119,9 +119,9 @@ You could run the application, then deposit some assets on <https://demos.reddio
 
 There are 3 overload for `watchDeposit`:
 
-- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer);`
-- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer, BigInteger startBlockNumber);`
-- `Disposable watchDeposit(Consumer<Deposits.LogDepositEventResponse> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
+- `Disposable watchDeposit(Consumer<Tuple2<Deposits.LogDepositEventResponse, EthBlock>> consumer);`
+- `Disposable watchDeposit(Consumer<Tuple2<Deposits.LogDepositEventResponse, EthBlock>> consumer, BigInteger startBlockNumber);`
+- `Disposable watchDeposit(Consumer<Tuple2<Deposits.LogDepositEventResponse, EthBlock>> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
 
 Parameter `consumer` should resolve the event, implement your own logic here.
 
@@ -141,9 +141,9 @@ The first overload is the default behavior, it watches events from the 16 blocks
 
 There are 3 overload for `watchNftDeposit`:
 
-- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer);`
-- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer, BigInteger startBlockNumber);`
-- `Disposable watchNftDeposit(Consumer<Deposits.LogNftDepositEventResponse> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
+- `Disposable watchNftDeposit(Consumer<Tuple2<Deposits.LogNftDepositEventResponse, EthBlock>> consumer);`
+- `Disposable watchNftDeposit(Consumer<Tuple2<Deposits.LogNftDepositEventResponse, EthBlock>> consumer, BigInteger startBlockNumber);`
+- `Disposable watchNftDeposit(Consumer<Tuple2<Deposits.LogNftDepositEventResponse, EthBlock>> consumer, BigInteger startBlockNumber, Long requiredBlockConfirmation);`
 
 Parameter `consumer` should resolve the event, implement your own logic here.
 
