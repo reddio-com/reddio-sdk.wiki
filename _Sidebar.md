@@ -1,4 +1,5 @@
 - [Home](https://github.com/reddio-com/reddio-sdk/wiki)
 - [Reddio Java SDK](https://github.com/reddio-com/reddio-sdk/wiki/Reddio-Java-SDK)
+  - [Tutorial: Get started with Reddio Java SDK](https://github.com/reddio-com/reddio-sdk/wiki/Get-started-with-Reddio-Java-SDK)
   - [Watch ETH Events on Java SDK](https://github.com/reddio-com/reddio-sdk/wiki/Watch-ETH-Events-on-Java-SDK)
 - [Reddio Unity SDK](https://github.com/reddio-com/reddio-sdk/wiki/Reddio-Unity-SDK)
