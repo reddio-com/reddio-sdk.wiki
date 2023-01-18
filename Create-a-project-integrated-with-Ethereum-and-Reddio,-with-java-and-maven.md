@@ -5,7 +5,12 @@ It requires Java and Maven to be installed.
 A project `reddio-java-sdk-tutorial` will be created by this command:
 
 ```bash
-mvn archetype:generate -DgroupId=com.example.app -DartifactId=reddio-java-sdk-tutorial -DarchetypeGroupId=com.github.ngeor.archetype-quickstart-jdk8 -DarchetypeArtifactId=archetype-quickstart-jdk8 -DinteractiveMode=false -DarchetypeVersion=2.8.1
+mvn archetype:generate -DgroupId=com.example.app \
+  -DartifactId=reddio-java-sdk-tutorial \
+  -DarchetypeGroupId=com.github.ngeor \
+  -DarchetypeArtifactId=archetype-quickstart-jdk8 \
+  -DinteractiveMode=false \
+  -DarchetypeVersion=2.8.1
 ```
 
 ## Step 2. Add Reddio Java SDK dependency
