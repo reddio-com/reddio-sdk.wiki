@@ -18,6 +18,6 @@ For example, this tutorial uses `0.0.24` version of Reddio Java SDK.
 <dependency>
     <groupId>com.reddio</groupId>
     <artifactId>reddio-api</artifactId>
-    <version>0.0.21</version>
+    <version>0.0.24</version>
 </dependency>
 ```
