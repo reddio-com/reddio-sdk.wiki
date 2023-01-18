@@ -51,10 +51,12 @@ public class Deposit {
 
 Execute the application, wait for a while, you will see the output like this:
 
-![](2023-01-18-14-49-40.png)
+<img width="1053" alt="2023-01-18-14-49-40" src="https://user-images.githubusercontent.com/20221408/213106014-bea36432-761c-4115-bd89-2638ff913546.png">
+
 
 It means the deposit transaction has been completed.
 
 Then we back to the [Reddio Marketplace Demo](https://demos.reddio.com/account), click into the `Account` page, then take a look in assets under `L2` tab, you will see the NFT has been deposited to Layer 2.
 
-![](2023-01-18-14-53-43.png)
+![2023-01-18-14-53-43](https://user-images.githubusercontent.com/20221408/213106082-11ce8854-3ffd-4c12-92e6-af18d4fb9789.png)
+
