@@ -10,9 +10,9 @@ mvn archetype:generate -DgroupId=com.example.app -DartifactId=reddio-java-sdk-tu
 
 ## Step 2. Add Reddio Java SDK dependency
 
-You can find the latest version of Reddio Java SDK on [maven central repository](https://central.sonatype.dev/artifact/com.reddio/reddio-api/0.0.21/versions).
+You can find the latest version of Reddio Java SDK on [maven central repository](https://central.sonatype.dev/artifact/com.reddio/reddio-api/0.0.24/versions).
 
-For example, this tutorial uses `0.0.21` version of Reddio Java SDK.
+For example, this tutorial uses `0.0.24` version of Reddio Java SDK.
 
 ```xml
 <dependency>
