@@ -6,8 +6,7 @@ As a demo, I would deposit this NFT to Layer 2 and withdraw it back to ETH.
 
 ![2023-01-18-14-44-44](https://user-images.githubusercontent.com/20221408/213105310-fa52c389-a281-4975-a7b5-399d9731cd4d.png)
 
-
-> If you do not have any NFT, you can get test assets following this tutorial
+> If you do not have any NFT, you can get test assets following [this tutorial](https://github.com/reddio-com/reddio-sdk/wiki/Prepare-a-test-account-and-test-assets)
 
 ## Deposit NFT to Layer 2
 
