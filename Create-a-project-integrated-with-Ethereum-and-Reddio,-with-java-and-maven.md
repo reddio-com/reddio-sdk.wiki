@@ -17,12 +17,12 @@ mvn archetype:generate -DgroupId=com.example.app \
 
 You can find the latest version of Reddio Java SDK on [maven central repository](https://central.sonatype.dev/artifact/com.reddio/reddio-api/0.0.24/versions).
 
-For example, this tutorial uses `0.0.24` version of Reddio Java SDK.
+For example, this tutorial uses `0.0.26` version of Reddio Java SDK.
 
 ```xml
 <dependency>
     <groupId>com.reddio</groupId>
     <artifactId>reddio-api</artifactId>
-    <version>0.0.24</version>
+    <version>0.0.26</version>
 </dependency>
 ```
