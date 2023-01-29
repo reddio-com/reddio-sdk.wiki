@@ -25,6 +25,8 @@ public class Deposit {
 
 ### Step 2. Deposit NFT by `EthereumInteraction`
 
+To deposit NFT to layer 2, it's required the private key to integrate with the Ethereum network. To export the private key from a wallet like Metamask, please refer to [this guide](https://metamask.zendesk.com/hc/en-us/articles/360015289632-How-to-export-an-account-s-private-key).
+
 ```java
     public static final String REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS = "0x941661bd1134dc7cc3d107bf006b8631f6e65ad5";
 
