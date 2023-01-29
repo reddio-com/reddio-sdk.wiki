@@ -2,6 +2,7 @@ The tutorial will introduce you to the Reddio Java SDK, also several examples ab
 
 - [1. Prepare a test account and test assets](https://github.com/reddio-com/reddio-sdk/wiki/Prepare-a-test-account-and-test-assets)
 - [2. Create a project integrated with Ethereum and Reddio, with java and maven](https://github.com/reddio-com/reddio-sdk/wiki/Create-a-project-integrated-with-Ethereum-and-Reddio,-with-java-and-maven)
-- [3. Deposit/Withdrawal assets between ETH and Layer 2](https://github.com/reddio-com/reddio-sdk/wiki/Deposit-Withdrawal-assets-between-ETH-and-Layer-2)
+- [3. Deposit assets to Layer 2](https://github.com/reddio-com/reddio-sdk/wiki/Deposit-assets-to-Layer-2)
 - 4. Transfer assets on Layer 2
 - 5. Buy/Sell NFTs on Layer 2
+- 6. Withdrawal assets from Layer 2 to ETH
