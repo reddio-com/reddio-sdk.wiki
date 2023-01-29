@@ -40,7 +40,8 @@ To deposit NFT to layer 2, it's required the private key to integrate with the E
         String starkKey = "0x" + CryptoService.getPublicKey(ethInteraction.getStarkPrivateKey()).toString(16);
         CompletableFuture<LogDepositWithToken> future = ethInteraction.depositERC721(
             REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS,
-            "2708",
+            // replace with your token id
+            "token-id-to-deposit",
             starkKey,
             GasOption.Market
         );
