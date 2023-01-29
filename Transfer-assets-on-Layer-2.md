@@ -21,13 +21,13 @@ It requires stark private key to transfer assets, and Reddio Java SDK provides a
 
         ReddioClient reddioClient = DefaultReddioClient.testnet();
         reddioClient.withStarkExSigner(senderStarkPrivateKey.toString(16)).transfer(
-            CryptoService.getPublicKey(senderStarkPrivateKey).toString(16),
+            "0x" + CryptoService.getPublicKey(senderStarkPrivateKey).toString(16),
             "1",
             REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS,
             // replace with your token id
             "token-id-to-deposit",
             DefaultReddioClient.TOKEN_TYPE_ERC721,
-            CryptoService.getPublicKey(receiverStarkPrivateKey).toString(16),
+            "0x" + CryptoService.getPublicKey(receiverStarkPrivateKey).toString(16),
             4194303L
         );
     }
