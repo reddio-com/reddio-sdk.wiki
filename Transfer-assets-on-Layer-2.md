@@ -6,7 +6,7 @@ We are going to transfer this NFT from account `Reddio Tutorial` to account `Red
 
 Create a new account, naming it as `Reddio Tutorial Receiver`.
 
-## 2. Transfer Assets between Accounts
+### 2. Transfer Assets between Accounts
 
 It requires stark private key to transfer assets, and Reddio Java SDK provides a method to get stark private key from Ethereum private key.
 
@@ -30,5 +30,17 @@ It requires stark private key to transfer assets, and Reddio Java SDK provides a
             "0x" + CryptoService.getPublicKey(receiverStarkPrivateKey).toString(16),
             4194303L
         );
+        ResponseWrapper<TransferResponse> transferResponse = future.get();
+        System.out.println(String.format("transfer NFT(token id: 2708): %s", transferResponse.getStatus()));
     }
 ```
+
+### Step 3. Execute the App
+
+Execute the application, and wait for a while, then you will see the output like this:
+
+It means the transfer has been completed.
+
+Then we go back to the [Reddio Marketplace Demo](https://demos.reddio.com/account), click into the `Account` page, then take a look in assets under `L2` tab, you will notice that the NFT has been transferred.
+
+Then we switch the connected wallet account to `Reddio Tutorial Receiver`, and take a look in assets under `L2` tab, you will notice that the NFT has been received.
