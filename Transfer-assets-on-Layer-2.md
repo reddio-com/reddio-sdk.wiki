@@ -1,4 +1,6 @@
-It requires 2 account to demo the transfer feature. The first account is just so-called `Reddio Tutorial`, so we are going to create a new account as the second account.
+## Overview
+
+Transfer assets on Layer 2 would be faster and more efficient than Ethereum, and have no gas fee.
 
 We are going to transfer this NFT from account `Reddio Tutorial` to account `Reddio Tutorial Receiver`.
 
@@ -8,7 +10,9 @@ We are going to transfer this NFT from account `Reddio Tutorial` to account `Red
 
 ## 1. Create the Second Account
 
-Create a new account, naming it as `Reddio Tutorial Receiver`.
+It requires two accounts to demo the transfer feature. The first account is just the so-called `Reddio Tutorial`, so we will create a new account as the second one.
+
+Create a new account, naming it `Reddio Tutorial Receiver`.
 
 ### 2. Transfer Assets between Accounts
 
