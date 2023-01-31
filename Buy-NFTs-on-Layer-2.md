@@ -46,16 +46,10 @@ In this tutorial, we will buy the NFT with token id `2728`, the price is `0.001 
 
     public static void main(String[] args) {
         ReddioClient reddioClient = DefaultReddioClient.testnet();
-        EthereumInteraction ethInteraction = DefaultEthereumInteraction.build(
-            DefaultReddioRestClient.testnet(),
-            DefaultEthereumInteraction.GOERIL_ID,
-            "",
-            "<your-eth-private-key>"
-        );
-        String starkPrivateKey = ethInteraction.getStarkPrivateKey().toString(16);
-        String starkKey = CryptoService.getPublicKey(ethInteraction.getStarkPrivateKey()).toString(16);
-        ResponseWrapper<OrderResponse> orderResponse = reddioClient.withStarkExSigner(starkPrivateKey).orderWithEth(
-            starkKey,
+        StarkKeys starkKeys = DefaultEthereumInteraction.getStarkKeys("<your-eth-private-key>", DefaultEthereumInteraction.GOERIL_ID);
+
+        ResponseWrapper<OrderResponse> orderResponse = reddioClient.withStarkExSigner(starkKeys.getStarkPrivateKey()).orderWithEth(
+            starkKeys.getStarkKey(),
             "ERC721",
             REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS,
             "2728",
@@ -63,6 +57,7 @@ In this tutorial, we will buy the NFT with token id `2728`, the price is `0.001 
             "1",
             OrderBehavior.BUY
         ).get();
+        System.out.println("order sequence id: " + orderResponse.data.getSequenceId());
 
         System.out.println("order sequence id: " + orderResponse.data.getSequenceId());
     }
