@@ -1,8 +1,8 @@
 ## Overview
 
-In this tutorial, we will use the marketplace to buy and sell some NTFs.
+In this tutorial, we will use the marketplace to buy some NTFs.
 
-Before we buy NFTs on the marketplace, it requires you have ETH balances on Layer 2.
+Before we buy NFTs on the marketplace, it requires you to have ETH balances on Layer 2.
 
 You could deposit some ETH on the account page of [Marketplace Web UI](https://demos.reddio.com/account).
 
