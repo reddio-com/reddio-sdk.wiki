@@ -33,20 +33,7 @@ Execute this application, the output would be like:
 
 In this tutorial, we will buy the NFT with token id `2728`, the price is `0.001 ETH`.
 
-### Step 2. Create a new `BuyNft` Class
-
-```java
-package com.example.app;
-
-public class BuyNft {
-
-    public static void main(String[] args) {
-
-    }
-}
-```
-
-### Step 3. Buy NFT with `ReddioClient`
+### Step 2. Buy NFT with `ReddioClient`
 
 ```java
     public static final String REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS = "0x941661bd1134dc7cc3d107bf006b8631f6e65ad5";
@@ -75,7 +62,7 @@ public class BuyNft {
     }
 ```
 
-### Step 4. Execute the App
+### Step 3. Execute the App
 
 Execute the application, and the output will be like:
 
