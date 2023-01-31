@@ -3,7 +3,7 @@
 In this tutorial, we will use the marketplace to buy and sell some NTFs.
 
 
-### Step 1. Pick the NFT you want to buy
+### Step 1. List NFTs on the marketplace, pick the NFT you want to buy
 
 You could see all the buyable NFTs in the [Reddio Marketplace Demo](https://demos.reddio.com/), the default page lists all the NFTs for sale, with the price.
 
