@@ -26,3 +26,5 @@ For example, this tutorial uses `0.0.26` version of Reddio Java SDK.
     <version>0.0.26</version>
 </dependency>
 ```
+
+**Please note the version of dependencies:** reddio SDK would use web3j 4.9.4, okhtttp 4.9.0, and kotlin-stdlib 1.4.10. Please keep the same version with your library.
