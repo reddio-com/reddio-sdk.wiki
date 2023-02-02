@@ -6,4 +6,4 @@ The tutorial will introduce you to the Reddio Java SDK, also several examples ab
 - [4. Transfer assets on Layer 2](https://github.com/reddio-com/reddio-sdk/wiki/Transfer-assets-on-Layer-2)
 - [5. Buy NFTs on Layer 2](https://github.com/reddio-com/reddio-sdk/wiki/Buy-NFTs-on-Layer-2)
 - [6. Sell NFTs on Layer 2](https://github.com/reddio-com/reddio-sdk/wiki/Sell-NFTs-on-Layer-2)
-- 7. Withdrawal assets from Layer 2 to ETH
+- [7. Withdrawal assets from Layer 2 to ETH](https://github.com/reddio-com/reddio-sdk/wiki/Withdrawal-assets-from-Layer-2-to-ETH)
