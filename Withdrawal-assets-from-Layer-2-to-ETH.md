@@ -10,6 +10,70 @@ In this tutorial, we are going to withdraw this NFT from Layer 2 to ETH.
 
 ## Step 1. Withdrawal from Layer 2 with `ReddioClient`
 
-## Step 2. Waiting the asset becoming available on ETH
+We could call reddio API to withdraw assets with `ReddioClient`:
+
+```java
+        ReddioClient reddioClient = DefaultReddioClient.testnet();
+        StarkKeys starkKeys = DefaultEthereumInteraction.getStarkKeys("<your-eth-private-key>", DefaultEthereumInteraction.GOERIL_ID);
+        reddioClient.withStarkExSigner(starkKeys.getStarkPrivateKey()).withdrawal(
+            starkKeys.getStarkKey(),
+            "1",
+            REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS,
+            "2728",
+            "ERC721",
+            "<your-eth-address>",
+            4194303L
+        ).get();
+```
+
+After executing the above code, you could find a certain NFT has gone from your balance. And you could find a related `Withdraw` record:
+
+![image](https://user-images.githubusercontent.com/20221408/216239435-3974fd49-e563-48aa-a4ed-67690129b344.png)
+
+That means reddio has handled the process of withdrawal.
+
+## Step 2. Waiting for the asset to become available on ETH
+
+The asset would be available on ETH in **5 - 6 hours**.
+
+Once the asset is available on ETH, we could find it on the "Withdrawal Area":
+
+![image](https://user-images.githubusercontent.com/20221408/216239785-588ddd47-8d2e-4021-a6b4-d0b4f4ea56b8.png)
+
+We could also list the available NFT with `ReddioClient`:
+
+```java
+public class WithdrawalStatus {
+    public static void main(String[] args) throws ExecutionException, InterruptedException {
+        ReddioClient client = DefaultReddioClient.testnet();
+        ResponseWrapper<WithdrawalStatusResponse> response = client.withdrawalStatus(WithdrawalStatusMessage.STAGE_WITHDRAWAREA, "0xB1A92fa2783daED8DF9ff6395a1D16e1F6fbd07C").get();
+        for (WithdrawalStatusResponse.WithdrawalStatusRecord item : response.getData()) {
+            System.out.println("Asset is available for withdrawal: " + item.symbol + " " + item.tokenId);
+        }
+    }
+}
+``` 
 
 ## Step 3. Withdrawal to your ETH address with `EthereumInteraction`
+
+```java
+public class WithdrawalLayer1 {
+    public static final String REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS = "0x941661bd1134dc7cc3d107bf006b8631f6e65ad5";
+
+    public static void main(String[] args) throws ExecutionException, InterruptedException {
+        DefaultReddioRestClient restClient = DefaultReddioRestClient.testnet();
+        ResponseWrapper<GetContractInfoResponse> contractInfo = restClient.getContractInfo(GetContractInfoMessage.of("ERC721", REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS)).get();
+        String assetType = contractInfo.getData().getAssetType();
+
+        EthereumInteraction ethInteraction = DefaultEthereumInteraction.build(restClient,
+            DefaultEthereumInteraction.GOERIL_ID,
+            // you could also use your own ETH node, or other service like Infura, etc.
+            "https://eth-goerli.g.alchemy.com/v2/<your-alchemy-api-key>",
+            "<your-eth-private-key>"
+        );
+        TransactionReceipt txn = ethInteraction.withdrawalERC721("<your-eth-address>", assetType, "2728", GasOption.Market).get();
+        String hash = txn.getTransactionHash();
+        System.out.println("withdrawal NFT(token id: 2728)txn hash: " + hash);
+    }
+}
+```
