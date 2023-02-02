@@ -56,6 +56,8 @@ public class WithdrawalStatus {
 
 ## Step 3. Withdrawal to your ETH address with `EthereumInteraction`
 
+At last, we need to interact with the smart contract on Ethereum to complete the process of withdrawal. We could do that with `EthereumInteraction`:
+
 ```java
 public class WithdrawalLayer1 {
     public static final String REDDIO_TEST_ASSET_ERC721_CONTRACT_ADDRESS = "0x941661bd1134dc7cc3d107bf006b8631f6e65ad5";
@@ -77,3 +79,9 @@ public class WithdrawalLayer1 {
     }
 }
 ```
+
+After executing the application, you could see the output like this:
+
+<img width="827" alt="image" src="https://user-images.githubusercontent.com/20221408/216243636-196cc5f2-a6f8-4627-885d-493cd05bd83f.png">
+
+It means the certain NFT has been withdrawn to your eth address. The related transaction in this tutorial could be found on [etherscan](https://goerli.etherscan.io/tx/0x6399a79719e18253ff7cbf0c5860e371ca252c6b5d2fc0d59118980a95ee680c).
