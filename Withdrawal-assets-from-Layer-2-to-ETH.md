@@ -2,7 +2,7 @@
 
 We can withdraw our asset from Layer 2 to ETH.
 
-The process of withdrawal requires 5 - 6 hours, because of the mechanism of ZK-Rollups.
+The process of withdrawal requires 4 - 8 hours on testnet(8 - 16 hours on mainnet), because of the mechanism of ZK-Rollups.
 
 In this tutorial, we are going to withdraw this NFT from Layer 2 to ETH.
 
@@ -34,7 +34,7 @@ That means reddio has handled the process of withdrawal.
 
 ## Step 2. Waiting for the asset to become available on ETH
 
-The asset would be available on ETH in **5 - 6 hours**.
+The asset would be available on ETH in **4 - 8 hours** on testnet(**8 - 16 hours** on mainnet).
 
 Once the asset is available on ETH, we could find it on the "Withdrawal Area":
 
