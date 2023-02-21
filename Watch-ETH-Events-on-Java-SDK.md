@@ -1,1 +1,1 @@
-This page has been moved to Reddio Website. Fore more information, see [Watching transaction events using the Reddio Java SDK](https://docs.reddio.com/guide/javasdk-reference/java-watch-eth-events.html)
+This page has been moved to Reddio Website. Fore more information, see [Watching transaction events using the Reddio Java SDK](https://docs.reddio.com/guide/javasdk-reference/java-watch-eth-events.html).
